@@ -1,0 +1,92 @@
+* {
+    font-family: sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    height: 75vh;
+    display: flex;
+    padding: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: .5rem;
+    gap: 2.5rem;
+}
+
+.inputArea {
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+}
+
+#taskName {
+    width: 20rem;
+    padding: 1rem;
+    border: 2px solid black;
+    border-radius: .5rem;
+}
+
+#taskName:focus {
+    border-color: #1D1BA3;
+    outline: none;
+}
+
+#addBtn {
+    width: 5rem;
+    padding: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: 0;
+    border-radius: .5rem;
+    color: white;
+}
+
+#tasks {
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    gap: .75rem;
+}
+
+.taskItem {
+    width: 100%;
+    height: 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #AFBABE;
+    border-radius: .5rem;
+    padding: 1.5rem;
+    background-color: #C5E1E5;
+}
+
+.delBtn {
+    padding: 1rem;
+    border: 0;
+    border-radius: .5rem;
+    background-color: #1D1BA3;
+    cursor: pointer;
+    color: white;
+}
+
+/* Colors */
+.c1 { background-color: #2C6BEC; }
+.c2 { background-color: #2362CC; }
+.c3 { background-color: #1D1BA3; }
+.c4 { background-color: #C5E1E5; }
+.c5 { background-color: #AFBABE; }
